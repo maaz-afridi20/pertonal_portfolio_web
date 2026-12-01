@@ -1,0 +1,406 @@
+html {
+  font-size: 16px;
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #fff8f0;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: 24px;
+  color: #55206d;
+}
+
+h1 {
+  font-family:
+    league spartan,
+    sans-serif;
+  line-height: 45px;
+  font-weight: 700;
+  font-size: 3rem;
+  color: #190d37;
+  margin-top: 0.3rem;
+  margin-bottom: 1rem;
+}
+h2 {
+  font-family:
+    league spartan,
+    sans-serif;
+  line-height: 40px;
+  font-weight: 700;
+  font-size: 36px;
+  color: #000;
+}
+
+.bigtext {
+  font-family: poppins, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 32px;
+  color: #331e61;
+  margin-bottom: 1rem;
+}
+
+#herosection {
+  display: flex;
+  margin: 0 auto 3rem auto;
+}
+
+#herotext {
+  flex: 1; /*   works just like 50%*/
+  padding: 2.3rem 0;
+  margin: 0 0.8rem 0 5rem;
+  line-height: 18px;
+}
+
+.heading-img-bigtext {
+  position: relative;
+  width: fit-content;
+}
+
+.heading-img-bigtext h1 {
+  position: relative;
+  z-index: 10;
+}
+#yellow-line {
+  position: absolute;
+  top: 22%;
+  left: 0;
+  z-index: -1;
+  /* rotate: -5deg;
+  margin-top:8px; */
+  margin-left: 15px;
+}
+#heroimgwrapper {
+  flex: 1;
+}
+#heroimg {
+  width: 100%;
+  height: auto;
+}
+
+.smalltext {
+  font-family: "roboto" sans-serif;
+  font-size: 0.75rem;
+  font-weight: 400;
+  line-height: 14px;
+  color: #000;
+}
+.hiname {
+  margin-top: 2rem;
+}
+
+#contactbtn {
+  height: 2.75rem;
+  width: 8.6rem;
+  border-radius: 0.25rem;
+  background-color: #2f2f2f;
+  color: #fff;
+  font-family: "inter";
+  font-size: 1rem;
+  border: none;
+  font-weight: 500;
+  line-height: 19px;
+  margin-top: 1.25rem;
+  text-decoration: none;
+  padding: 12px 24px;
+}
+#wholepricing {
+  margin: 3rem auto;
+  max-width: 85%;
+}
+#wholepricing h2 {
+  margin-bottom: 1rem;
+}
+.overtitle {
+  font-family: "poppins" sans-serif;
+  font-size: 0.75rem;
+  font-weight: 600;
+  line-height: 1rem;
+  color: #2858ff;
+  text-align: center;
+  text-transform: uppercase;
+  margin-bottom: 0.5rem;
+}
+
+.section-heading {
+  max-width: 700px;
+  text-align: center;
+  margin: 0 auto;
+}
+.section-subtitle {
+  font-family: "Poppins";
+  font-weight: bold;
+  letter-spacing: 0%;
+  text-align: center;
+  color: #190d37;
+  max-width: 700px;
+  margin: 0.5rem auto 3rem auto;
+}
+
+#experience-whole {
+  display: flex;
+  /* background-color: brown; */
+  max-width: 90%;
+  margin: 3rem auto 5rem auto;
+}
+.experience-explaining {
+  width: 340px;
+  margin: 0 auto;
+  text-align: center;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+}
+
+.what-i-do-whole {
+  position: relative;
+}
+.curve-blue {
+  position: absolute;
+  right: 2%;
+  top: 27%;
+  z-index: -1;
+}
+.curve-orange {
+  position: absolute;
+  left: 1%;
+  top: 60%;
+  display: block;
+  z-index: -1;
+}
+
+.experience-explaining-heading {
+  font-family: "Poppins";
+  color: #190d37;
+  font-weight: bold;
+  margin-bottom: 0;
+}
+.experience-explaining-subtitle {
+  font-family: Inter;
+  font-weight: 16;
+  font-weight: bold;
+  line-height: 24px;
+  text-align: center;
+  color: #55206d;
+  padding: 0 20px;
+  margin-top: 5px;
+}
+
+/* ====================MY PROJECTS====================== */
+
+#projects-name-whole {
+  display: flex;
+  text-align: left;
+  margin: 0 100px;
+  align-items: center;
+}
+.project-name-box.pn2 {
+  background-color: #ffe819;
+}
+.project-name-box.pn3 {
+  background-color: #ff1919;
+}
+.project-name-box {
+  font-family: "Poppins";
+  background-color: #19acff;
+  font-weight: bold;
+  font-size: 3rem;
+  width: 160px;
+  height: 160px;
+  text-align: center;
+  align-content: center;
+  border-radius: 10px;
+}
+.project-name-box pn2 {
+  background-color: aqua;
+}
+
+.projects-names-details {
+  margin-left: 1.25rem;
+}
+.projects-names-details .experience-explaining-subtitle {
+  text-align: left;
+  padding: 0;
+}
+
+.projects-link {
+  color: #6a87a3;
+  letter-spacing: 2;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.project-name-box h1 {
+  color: #fff;
+}
+
+#pricingboxeswhole {
+  display: flex;
+}
+
+.pricing {
+  width: 33.33%;
+}
+
+.pricing-card {
+  margin: 0 10px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 6px 2px 25px -9px #0000001a;
+  padding: 1.25rem;
+  background-color: #fff;
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.pricing-card:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+}
+
+.card2 {
+  background-color: #ffd748;
+}
+.card2 .service {
+  color: black;
+}
+.card2 .service-contact-btn {
+  background-color: #2f2f2f;
+  color: #fff;
+}
+.card2 .service-contact-btn:hover {
+  background-color: #8b8b8b;
+  color: #000;
+  background-color: #fff;
+}
+
+.perpage {
+  font-family: "Poppins" sans-serif;
+  font-size: 14px;
+  font-weight: 400px;
+  line-height: 21px;
+  color: #8a8a8a;
+  margin: 0;
+}
+.service {
+  font-family: "poppins" sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 21px;
+  color: #2858ff;
+  margin: 10px 0;
+}
+
+.price {
+  font-family: "Poppins" sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 3rem;
+  color: #000;
+  margin-top: 8px;
+}
+
+.service-description {
+  font-family: "Poppins";
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 21px;
+  color: #8b8b8b;
+  margin-top: 10px;
+}
+
+.service-benefit {
+  padding: 0;
+  list-style: none;
+  font-family: "Poppins";
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.25rem;
+  color: #666;
+}
+ul li input {
+  cursor: pointer;
+  height: 12px;
+  width: 12px;
+  border-radius: 50%;
+  accent-color: #666;
+  margin: 0;
+}
+
+ul li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.5rem;
+  align-content: center;
+}
+
+.service-contact-btn {
+  width: 100%;
+  height: 43px;
+  padding: 10px 5px;
+  background-color: #fff;
+  border-radius: 0.25rem;
+  border: 1.4px solid #2f2f2f;
+  cursor: pointer;
+  color: #2f2f2f;
+  font-family: "Inter";
+  font-size: 1rem;
+  font-weight: 500;
+  line-height: 19px;
+  transition: border-radius 0.3s ease-out;
+}
+
+.service-contact-btn:hover {
+  background-color: #2f2f2f;
+  color: #fff;
+  border-radius: 20px;
+}
+
+/* =============FAQS======================= */
+.faqs {
+  width: 70%;
+  margin: 0 auto;
+}
+
+section {
+  margin-top: 3rem;
+}
+.faq-summary {
+  text-align: left;
+  cursor: pointer;
+}
+.faqs-item {
+  margin: 0.5rem 0;
+}
+.faqs-item summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+/* .faqs-item summary::-webkit-details-marker {
+  display: none;
+} */
+.arrow {
+  transition: transform 0.5s ease;
+}
+section details[open] .arrow {
+  transform: rotate(182deg);
+  /* transition: transform 3s ease; */
+}
+section p {
+  padding-left: 1.25rem;
+}
+/* =============FOOTER======================= */
+#footer {
+  font-family: Inter;
+  font-weight: 500;
+  line-height: 1.12rem;
+  font-size: 0.75rem;
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 1.25rem;
+  margin-top: 3rem;
+}

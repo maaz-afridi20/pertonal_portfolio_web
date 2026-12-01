@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/style.css">
+    <title>Jovian</title>
+</head>
+
+<body>
+    <div id="navbar">
+        <img id="logo"
+            src="https://imgs.search.brave.com/GAjm3Pf01hOgkYz3fl____wLEX1iK3VlMRX7axJoAiA/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9taXIt/czMtY2RuLWNmLmJl/aGFuY2UubmV0L3By/b2plY3RfbW9kdWxl/cy8xNDAwX3dlYnAv/OTM3OTFjMTc5MTAy/Nzc3LjY0ZjNiZDMy/ZTZlZmYuanBn"
+            alt="Jovian Logo">
+    </div>
+    <img id="banner" src="../../assets/unsplashbanner.jpg" alt="Sorry">
+    <h1>About Jovian</h1>
+
+    <div id="about">
+        <div id="team">
+            <img class="teamImg" src="../../assets/vitaly-gariev-eXe186bFR5Q-unsplash.jpg" alt="">
+        </div>
+
+        <div id="description">
+            <p class="aboutP">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Neque sit ipsa hic repellat quos optio natus
+                impedit.
+                Repudiandae quisquam consectetur <b id="price">500,000$</b> <b>450,000$</b> magni fuga voluptatum. Rerum
+                commodi deleniti assumenda
+                consectetur laboriosam
+                iste.
+            </p>
+
+            <p class="aboutP2">
+                we also offer some more things job Opportunities
+            <ol>
+                <li> <a href="https://jovian.com/" target="_blank">Full Stack Developer</a> </li>
+                <li> <a href="https://youtube.com/" target="_blank">DataScience Bootcamp</a> </li>
+                <li> <a href="https://facebook.com/" target="_blank">Jovian Bootcamp</a> </li>
+            </ol>
+            </p>
+        </div>
+
+    </div>
+
+    <!--  -->
+    <h2>Job Opportunities</h2>
+
+    <div id="jobs">
+        <table id="jobs-table">
+            <tr id="jobs-header-row">
+                <th rowspan="2">Job Title</th>
+                <th colspan="2">Location</th>
+                <th rowspan="2">Salary</th>
+                <th rowspan="2">Posted On</th>
+            </tr>
+
+            <tr id="jobs-header-row">
+                <th>City</th>
+                <th>Country</th>
+            </tr>
+
+            <tr class="jobs-data-row">
+                <td>Front-end-Developer</td>
+                <td>Bengalaru</td>
+                <td>India</td>
+                <td>120,000$</td>
+                <td>March 3, 2020</td>
+            </tr>
+            <tr class="jobs-data-row">
+                <td>Back-end-Developer</td>
+                <td>Islamabad</td>
+                <td>Pakistan</td>
+                <td>99000 Pkr</td>
+                <td>Sep 19 1990</td>
+            </tr>
+            <tr class="jobs-data-row">
+                <td>Data Scientist</td>
+                <td>Sans Fransisco</td>
+                <td>America</td>
+                <td>490000$</td>
+                <td>Sep 19 2024</td>
+            </tr>
+            <tr class="jobs-data-row">
+                <td>Software Engineer</td>
+                <td colspan="2">Remote</td>
+                <!-- <td>United Arab Emirates</td> -->
+                <td>55000 dr</td>
+                <td>Aug 21 2025</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- ================================================================== -->
+
+
+    <div id="application">
+        <h2>submit your application</h2>
+        <form id="application-form" action="" method="POST">
+            <div>
+                <label for="Full Name">Name</label> <br>
+                <input type="text" id="name" name="Full Name" placeholder="Jhon Elia">
+            </div>
+
+            <div>
+                <label for="email">Email</label> <br>
+                <input type="email" id="email" name="email" required placeholder="something@gmail.com">
+            </div>
+
+            <div>
+                <label for="phone">Phone</label> <br>
+                <input type="number" id="phone" name="phone" placeholder="48729592" required>
+            </div>
+            <div>
+                <label for="phone">Date Of Birth</label> <br>
+                <input type="date" id="date" name="date">
+            </div>
+
+            <div>
+                <label for="appliedPosition">Position Applied For</label> <br>
+                <select name="appliedPosition" id="appliedPosition">
+                    <option value="">Select...</option>
+                    <option value="Engineer">Engineer</option>
+                    <option value="Graphic-Engineer">Graphic-Engineer</option>
+                    <option value="Machine-Learning-Engineer">Machine-Learning-Engineer</option>
+                    <option value="Computer-Scientist">Computer-Scientist</option>
+                </select>
+
+            </div>
+            <div>
+                <label for="resume">Resume</label> <br>
+                <input type="file" id="resume" name="resume" accept=".pdf, .doc, .docx">
+            </div>
+
+            <div>
+                <label for="coverletter">Cover Letter</label> <br>
+                <textarea name="coverletter" id="coverletter" placeholder="enter what you think..."></textarea>
+            </div>
+
+            <div>
+                <label for="terms">
+                    <input type="checkbox"> I agree to terms and conditions
+                </label>
+            </div>
+
+            <div>
+                <input type="submit" value="Submit Application">
+            </div>
+
+        </form>
+    </div>
+
+
+
+    <div id="footer">
+        <ul id="footer-links">
+            <li>Courses</li>
+            <li>Youtube</li>
+            <li>Programms</li>
+        </ul>
+        <span id="copyright">© Copyright 2023, Jovian</span>
+    </div>
+</body>
+
+</html>
